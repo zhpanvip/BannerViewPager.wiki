@@ -5,7 +5,7 @@
 
 <p align="center">
   <a target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=yHQU7OuoIazbu8vXGt1wC37RsPzhnR61&jump_from=webapi"><img border="0" 
-  src="https://pub.idqqimg.com/wpa/images/group.png" alt="QQ群60902509” title="QQ群60902509">
+  src="https://pub.idqqimg.com/wpa/images/group.png" alt="QQ群60902509" title="QQ群60902509">
  </a>
 <a href="https://qm.qq.com/cgi-bin/qm/qr?k=yHQU7OuoIazbu8vXGt1wC37RsPzhnR61&jump_from=webapi">
     <img src="https://img.shields.io/badge/QQ群-60902509-brightness.svg" />  
