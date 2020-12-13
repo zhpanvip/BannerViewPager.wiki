@@ -1,4 +1,20 @@
+
 ### Contact
- **If you have any question regard to BannerViewPager, please scan the QR code and join the QQ group to communicate.**
- 
-![QQ交流群60902509](https://gitee.com/zhpanvip/images/raw/master/project/group/qq_group.png)
+
+<p align="center">
+  <a target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=yHQU7OuoIazbu8vXGt1wC37RsPzhnR61&jump_from=webapi"><img border="0" 
+  src="https://pub.idqqimg.com/wpa/images/group.png" alt="BVP交流群" title="BVP交流群">
+ </a>
+<a href="https://qm.qq.com/cgi-bin/qm/qr?k=yHQU7OuoIazbu8vXGt1wC37RsPzhnR61&jump_from=webapi">
+    <img src="https://img.shields.io/badge/QQ群-60902509-brightness.svg" />  
+  </a>
+ <a href="https://zhpanvip.gitee.io">
+    <img src="https://img.shields.io/badge/✨-我的博客-orange.svg" />
+  </a>
+  <a href="https://juejin.im/user/2735240659359448/posts">
+    <img src="https://img.shields.io/badge/🍧-掘金-brightness.svg" />  
+  </a>
+</p>
+
+
+
