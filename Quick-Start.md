@@ -93,7 +93,7 @@ class SimpleAdapter : BaseSimpleAdapter<CustomBean>() {
  #### Kotlin Code
 
   ```
-      private lateinit var mViewPager: BannerViewPager<CustomBean, NetViewHolder>
+      private lateinit var mViewPager: BannerViewPager<CustomBean>
       ...
 
       private fun setupViewPager() {
@@ -128,7 +128,7 @@ class SimpleAdapter : BaseSimpleAdapter<CustomBean>() {
 If fetching data synchronously，you can call create(List<T>) method with parameters.
 
  ```
-      private lateinit var mViewPager: BannerViewPager<CustomBean, NetViewHolder>
+      private lateinit var mViewPager: BannerViewPager<CustomBean>
       ...
 
       private fun setupViewPager() {
