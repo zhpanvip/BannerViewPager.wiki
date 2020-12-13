@@ -1,4 +1,3 @@
-## Preview
 
  ### [Click here or scan the QR code to download demo apk](https://www.pgyer.com/bannerviewpager). 
  
