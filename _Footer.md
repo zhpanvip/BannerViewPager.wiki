@@ -1,6 +1,8 @@
 
 ### Contact
 
+ **If you have any question regard to BannerViewPager, please scan the QR code and join the QQ group to communicate.**
+
 <p align="center">
   <a target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=yHQU7OuoIazbu8vXGt1wC37RsPzhnR61&jump_from=webapi"><img border="0" 
   src="https://pub.idqqimg.com/wpa/images/group.png" alt="BVP交流群" title="BVP交流群">
