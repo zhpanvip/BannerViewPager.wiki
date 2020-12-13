@@ -17,4 +17,15 @@
 </p>
 
 
+## <span id="Sponsor"> Donation </span>
+
+**如果您觉得BVP库还不错，您可以对BVP打赏哦，您的支持将是我持续维护的动力。**
+
+| AliPay | WeChat |
+|--|--|
+| ![AliPay](https://gitee.com/zhpanvip/images/raw/master/project/pay/pay_alipay.jpg) |  ![WeChat](https://gitee.com/zhpanvip/images/raw/master/project/pay/pay_wechat.png) |
+
+
+
+
 
