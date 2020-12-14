@@ -2,7 +2,7 @@
 
 ## [1.Quick Starts](https://github.com/zhpanvip/BannerViewPager/wiki/1.Quick-Starts)
 
-## [2.API](https://github.com/zhpanvip/BannerViewPager/wiki/2.API)
+## [2.API](https://github.com/zhpanvip/BannerViewPager/wiki/2.Docment)
 
 ## [3.Multiple View Types](https://github.com/zhpanvip/BannerViewPager/wiki/3.Multiple-View-Types)
 
