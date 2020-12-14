@@ -6,7 +6,7 @@
 
 ## [3.Multiple View Types](https://github.com/zhpanvip/BannerViewPager/wiki/3.Multiple-View-Types)
 
-## [4.Custom IndicatorView](https://github.com/zhpanvip/BannerViewPager/wiki/3.Multiple-View-Types)
+## [4.Custom IndicatorView](https://github.com/zhpanvip/BannerViewPager/wiki/4.Custom-IndicatorView)
 
 # 中文 
 
