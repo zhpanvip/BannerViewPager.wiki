@@ -20,4 +20,4 @@
 
 ## [4.使用ViewBinding与DataBinding](https://github.com/zhpanvip/BannerViewPager/wiki/09.使用ViewBinding与DataBinding)
 
-## [5.自定义Indicator](https://github.com/zhpanvip/BannerViewPager/wiki/10.自定义Indicator)
+## [5.自定义指示器](https://github.com/zhpanvip/BannerViewPager/wiki/10.自定义Indicator)
