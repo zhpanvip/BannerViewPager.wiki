@@ -1,7 +1,7 @@
 
 ### Contact
 
- **If you have any question regard to BannerViewPager, please scan the QR code and join the QQ group to communicate.**
+ **如果使用中有任何问题可以加QQ群**
 
 <p align="center">
  <img src="https://gitee.com/zhpanvip/images/raw/master/project/group/qq_group.png" title="QQ交流群60902509" alt="QQ交流群60902509"/>
