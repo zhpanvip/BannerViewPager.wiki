@@ -12,7 +12,7 @@
 
 # 中文 
 
-## [1.快速使用](https://github.com/zhpanvip/BannerViewPager/wiki/06.快速使用)
+## [1.快速开始](https://github.com/zhpanvip/BannerViewPager/wiki/06.快速使用)
 
 ## [2.API文档](https://github.com/zhpanvip/BannerViewPager/wiki/07.API文档)
 
