@@ -1,7 +1,7 @@
 
 ### Contact
 
- **如果使用中有任何问题可以加QQ群**
+ **如果使用中有任何问题可以加微信群交流，也可加我微信：tjxyrrs-1024 **
 
 <p align="center">
  <img src="https://gitee.com/zhpanvip/images/raw/master/project/group/qq_group.png" title="QQ交流群60902509" alt="QQ交流群60902509"/>
