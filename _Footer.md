@@ -2,10 +2,9 @@
 ### Contact
 
  **如果使用中有任何问题可以加微信群交流**
-
-<p align="center">
- <img src="https://gitee.com/zhpanvip/images/raw/master/project/group/qq_group.png" title="QQ交流群60902509" alt="QQ交流群60902509"/>
-</p>
+| QQ群 | 微信群 |
+|--|--|
+| ![QQ Group](https://gitee.com/zhpanvip/images/raw/master/project/group/qq_group.png) |  ![WeChat](https://gitee.com/zhpanvip/images/raw/master/project/group/wechat.png) |
 
 <p align="center">
   <a target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=yHQU7OuoIazbu8vXGt1wC37RsPzhnR61&jump_from=webapi"><img border="0" 
