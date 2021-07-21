@@ -2,7 +2,7 @@
 
 欢迎关注我的其他开源库
 
-- Android面试宝典:[AndroidNote](https://github.com/zhpanvip/AndroidNote)
+- Android面试宝典：[AndroidNote](https://github.com/zhpanvip/AndroidNote)
 
 - ViewPager指示器：[ViewPagerIndicator](https://github.com/zhpanvip/viewpagerindicator)
 
