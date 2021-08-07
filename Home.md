@@ -18,20 +18,30 @@
 - insertItem and removeItem Supported. (3.2.0)
 - addItemDecoration Supported. (3.2.0)
  
-### [Click here or scan the QR code to download demo apk](https://www.pgyer.com/bannerviewpager). 
+## Preview
+
+ ### [Click here or scan the QR code to download demo apk](https://www.pgyer.com/bannerviewpager).
  
- Due to the download platform restrictions, each version can only be downloaded up to 10 times. Download links for other versions:：[Download V3.2.0](https://www.pgyer.com/24463b9b840a6317f3c98f6f3082685c),[Download V3.1.4](https://www.pgyer.com/472da9094cdc6175afdb36d99292de94)
+ Download links for other versions: [Download V3.5.0](https://www.pgyer.com/6c1abffc266a799fee559f1edc2cf6ff),[Download V3.4.0](https://www.pgyer.com/8c1deb4b38ea81d9c62e639dcdeeba39)
 
 ![QRCode](https://gitee.com/zhpanvip/images/raw/master/project/banner/qrcode.png)
 
 
 ### 1.PageStyle
 
-[Sample Click Here](https://github.com/zhpanvip/BannerViewPager/blob/master/app/src/main/java/com/example/zhpan/circleviewpager/fragment/PageFragment.java)
+[Sample Click Here](https://github.com/zhpanvip/BannerViewPager/blob/master/app/src/main/java/com/example/zhpan/banner/fragment/PageFragment.kt)
 
 | MULTI_PAGE |MULTI_PAGE_SCALE | MULTI_PAGE_OVERLAP |
 |--|--|--|
 | ![MULTI_PAGE](https://gitee.com/zhpanvip/images/raw/master/project/banner/page_style_multi.gif) |![MULTI_PAGE](https://gitee.com/zhpanvip/images/raw/master/project/banner/page_style_multi_scale.gif) |![MULTI_PAGE](https://gitee.com/zhpanvip/images/raw/master/project/banner/page_style_multi_overlay.gif) |
+
+### More Page Styles
+
+Many page styles can be implement using the setPageStyle() and setRevealWidth().
+
+| Style 1 | Style 2 | Style 3 |
+|--|--|--|
+| ![MULTI_PAGE1](https://gitee.com/zhpanvip/images/raw/master/project/banner/page_style_1.gif) |![MULTI_PAGE2](https://gitee.com/zhpanvip/images/raw/master/project/banner/page_style_2.gif) |![MULTI_PAGE3](https://gitee.com/zhpanvip/images/raw/master/project/banner/page_style_3.gif) |
 
 ### [2.Indicator](https://github.com/zhpanvip/viewpagerindicator)
 
@@ -41,7 +51,7 @@ The Indicator library was split from BannerViewPager,the new repo is [ViewPagerI
 
 BannerViewPager supports three Indicator Styles and five Indicator Slide mode now.
 
-[Sample Click Here](https://github.com/zhpanvip/BannerViewPager/blob/master/app/src/main/java/com/example/zhpan/circleviewpager/fragment/IndicatorFragment.java)
+[Sample Click Here](https://github.com/zhpanvip/BannerViewPager/blob/master/app/src/main/java/com/example/zhpan/banner/fragment/IndicatorFragment.java)
 
 | Attrs | CIRCLE | DASH | ROUND_RECT |
 |--|--|--|--|
@@ -54,7 +64,7 @@ BannerViewPager supports three Indicator Styles and five Indicator Slide mode no
 
 It's also support to custom indicator style,just need extends BaseIndicatorView or implement the IIndicator and override methods, then you can draw Indicators for whatever you want.
 
-[Sample Click Here](https://github.com/zhpanvip/BannerViewPager/blob/master/app/src/main/java/com/example/zhpan/circleviewpager/fragment/OthersFragment.java)
+[Sample Click Here](https://github.com/zhpanvip/BannerViewPager/blob/master/app/src/main/java/com/example/zhpan/banner/fragment/OthersFragment.java)
 
 | Figure Indicator | Drawable Indicator | Indicator below of Banner |
 |--|--|--|
