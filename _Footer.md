@@ -1,4 +1,8 @@
-## 作者的其他开源库，欢迎关注
+## 公众号
+
+![公众号:玩转安卓Dev](https://gitee.com/zhpanvip/images/raw/master/project/group/wechat_dyh.png)
+
+## 作者的其他开源库
 
 
 ### Android面试宝典：[AndroidNote](https://github.com/zhpanvip/AndroidNote)
