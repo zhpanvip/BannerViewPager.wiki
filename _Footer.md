@@ -1,6 +1,7 @@
-## 公众号
+## 推荐关注公众号，建立自己的Android知识体系。
 
-![公众号:玩转安卓Dev](https://gitee.com/zhpanvip/images/raw/master/project/group/wechat_dyh.png)
+<img src="https://gitee.com/zhpanvip/images/raw/master/project/group/wechat_dyh.png" height="150" />
+
 
 ## 作者的其他开源库
 
